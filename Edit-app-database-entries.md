@@ -43,13 +43,15 @@ The attribute `display` can be set to `false` in order to hide the record from
 the listing (can be used to, for example, add a record for additional budget
 flowing over from last year).
 
-Creating a record can be done like this:
+### Creating a record 
+can be done like this:
 
 ```
 Donation.create(name: 'GitLab, Inc.', email: 'info@gitlab.com', ...)
 ```
 
-Editing a record can be done like this:
+### Editing a record
+can be done like this:
 
 ```
 donation = Donation.where(name: 'GitLab, Inc.').first
